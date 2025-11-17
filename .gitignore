@@ -1,0 +1,5 @@
+data/*.csv
+data/*.zst
+data/*.gz
+data/*.zip
+data/
