@@ -1,0 +1,13 @@
+[server]
+host = 0.0.0.0
+http_port = 4200
+pg_port = 5432
+
+[auth]
+admin_user = admin
+admin_password = changeme
+
+[storage]
+# Uncomment or edit if your MonkDB build supports toggling compression here
+# compression_enabled = false
+# compression_algorithm = zstd
