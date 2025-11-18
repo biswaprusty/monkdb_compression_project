@@ -3,3 +3,4 @@ data/*.zst
 data/*.gz
 data/*.zip
 data/
+data/test_big.csv
